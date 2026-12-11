@@ -59,4 +59,4 @@ This project is distributed under the [PolyForm Noncommercial License 1.0.0](htt
 - When redistributing this software, you must include a copy of the license terms (or the URL above) and the following `Required Notice` line.
 - This is a source-available license, not an open-source license as defined by the Open Source Initiative (OSI).
 
-`Required Notice: Copyright (c) 2026 vor_ges`
+`Required Notice: Copyright (C) 2026 vor_ges and nur_ieren`
