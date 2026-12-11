@@ -1,10 +1,10 @@
-# Booth ID Copier
+# BoothKey
 
 A Chrome extension for copying BOOTH product IDs from product links.
 
 ## Concept
 
-Booth ID Copier was created to make it easier to retrieve product IDs from BOOTH URLs.
+BoothKey was created to make it easier to retrieve product IDs from BOOTH URLs.
 
 Instead of opening a product page and manually extracting its ID, you can use the browser's context menu to copy the ID directly from a product link.
 
