@@ -11,7 +11,7 @@ Instead of opening a product page and manually extracting its ID, you can use th
 ## Overview
 
 - **Platform:** Chromium-based browsers supporting Manifest V3
-- **Version:** 1.3
+- **Version:** 2.3.0
 - **Context Menu:** `Copy Booth ID`
 
 ## Features
